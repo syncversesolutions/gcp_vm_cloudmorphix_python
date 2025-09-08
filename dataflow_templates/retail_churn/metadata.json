@@ -1,0 +1,32 @@
+{
+  "name": "Retail Churn Template",
+  "description": "Flex template for Retail Churn prediction",
+  "parameters": [
+    {
+      "name": "input_file",
+      "label": "Input file",
+      "helpText": "Path to the input CSV file in GCS"
+    },
+    {
+      "name": "schema_file",
+      "label": "Schema file",
+      "helpText": "Path to the JSON schema file in GCS"
+    },
+    {
+      "name": "output_table",
+      "label": "Output BigQuery table",
+      "helpText": "BigQuery table to write output data to"
+    }
+  ],
+  "environment": {
+    "tempLocation": "gs://cloud-morphix/tmp/",
+    "bypassTempDirValidation": true,
+    "additionalUserLabels": {},
+    "flexRSVP": true,
+    "machineType": "n1-standard-1",
+    "sdk_container_image": "gcr.io/cloud-morphix/dataflow-python",
+    "env_variables": {
+      "PY_FILE": "template_flex.py"
+    }
+  }
+}
