@@ -16,6 +16,12 @@
       "name": "output_table",
       "label": "Output BigQuery table",
       "helpText": "BigQuery table to write output data to"
+    },
+    {
+      "name": "bq_method",
+      "label": "BigQuery write method",
+      "helpText": "Choose STREAMING_INSERTS (default) or FILE_LOADS. FILE_LOADS requires a valid tempLocation GCS path.",
+      "defaultValue": "STREAMING_INSERTS"
     }
   ],
   "environment": {
